@@ -1,48 +1,90 @@
-# 2027 Personal Planner
+#  2027 Personal Planner
 
-A personal productivity and life-planning web application designed to bring different aspects of everyday life into one organised digital workspace.
+*A personal digital workspace to organise, plan and document different aspects of everyday life.*
 
-## Project Overview
+## About the Project
 
-This project aims to develop an interactive personal planner that combines productivity tools, personal organisation and lifestyle tracking.
+The **2027 Personal Planner** is a personal productivity and life-planning web application designed to bring multiple aspects of everyday life into one organised digital workspace.
 
-The application is being developed iteratively using AI-assisted development with Claude.
+The idea behind this project is to create an interactive planner that combines productivity, personal development, financial organisation and lifestyle tracking in one place.
 
-## Features — Stage 1
+Rather than using multiple applications for different purposes, this project aims to provide a centralised space for planning and managing everyday activities.
 
-- Daily task management
-- Vision board
-- Prayer and habit tracking
-- Personal budgeting
-- Travel planning
-- Monthly reflections
-- Organised folder-based dashboard
+This is an ongoing personal project, currently in **Stage 1 of development**.
+
+## 🎯 Project Objectives
+
+- Build a functional and responsive personal planning application.
+- Create an organised digital workspace for different areas of life.
+- Explore frontend development and application functionality.
+- Understand how browser-based data storage works.
+- Practise software development through continuous improvements and testing.
+
+## 🗂️ Features
+
+The planner is designed around several dedicated sections:
+
+| Section | Description |
+|---|---|
+| Daily Planner | Daily tasks, to-do lists and productivity tracking |
+| Vision Board | Visual representation of personal goals and aspirations |
+| Deen & Ibadah | Prayer and Quran reading tracking |
+| Budget Planner | Personal budgeting and financial organisation |
+| Travel Planner | Travel ideas, itineraries and savings goals |
+| Monthly Reflection | Personal progress and monthly reflections |
+| Knowledge Library | A space for learning notes and useful information |
+
+*Features are being developed and improved progressively.*
+
+## Technologies & Tools
+
+- HTML — Application structure
+- CSS — Styling and responsive interface
+- JavaScript — Application functionality and interactions
+- Python — Build script
+- Browser localStorage — Client-side data persistence
+- Git & GitHub — Version control and project management
+- Claude AI — AI-assisted development
+
+## Screenshots
+
+Screenshots of the application will be added as development progresses.
+
+<!-- Add actual screenshots here -->
+<!-- Example: ![Dashboard](screenshots/dashboard.png) -->
 
 ## Development Roadmap
 
-This is an ongoing project. More features, improvements and testing will be added throughout development.
+- [x] Stage 1 — Initial application structure and core planner sections
+- [ ] Stage 2 — Feature improvements and user experience
+- [ ] Stage 3 — Enhanced budgeting and financial tracking
+- [ ] Stage 4 — Improved travel planning and savings management
+- [ ] Stage 5 — Additional productivity and knowledge management features
+- [ ] Stage 6 — Data backup, export and import functionality
+- [ ] Stage 7 — Testing, debugging and responsive design improvements
+- [ ] Stage 8 — Documentation and deployment
 
-## Development Tools
+## Learning Journey
 
-- Claude AI — AI-assisted development
-- GitHub — Source code management and version control
+Through this project, I aim to gain practical exposure to:
 
-## Project Status
+- Frontend application development
+- Understanding HTML, CSS and JavaScript
+- Browser storage and data persistence
+- Application testing and debugging
+- Git and GitHub version control
+- Iterative software development
 
-Currently in development — Stage 1.
+## 📌 Project Status
 
-## Disclaimer
+**Currently in development — Stage 1.**
 
-This repository contains a demonstration version with sample data. It is separate from my personal planner and does not contain my actual personal entries or financial information.
+This is an evolving project. New features, improvements and technical experiments will be documented as development continues.
 
-## Run
-    python3 build.py
-    python3 -m http.server
-Open http://localhost:8000. Outside Claude, data stays in your browser's localStorage.
+## ⚠️ Disclaimer
 
-## Edit
-Change files in `src/`, then rebuild. `index.html` is generated.
+This repository contains a separate development version with sample data. It does not contain my personal planner entries or private information.
 
-Folder artwork is not included; folders show plain colours. Add only images you have the right to share.
+---
 
-Never commit real planner entries or exports.
+*Built as a personal learning project with AI-assisted development.*
