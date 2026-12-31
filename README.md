@@ -75,6 +75,85 @@ Through this project, I aim to gain practical exposure to:
 - Git and GitHub version control
 - Iterative software development
 
+## 🖥️ Application Preview
+
+Take a look at the current Stage 1 interface of the 2027 Personal Planner.
+
+![Planner Dashboard](screenshots/dashboard.png)
+
+*Note: This project is currently under development. The interface and features may change as new improvements are introduced.*
+
+## 🚀 How to Run Locally
+
+You can download and run the application locally on your computer by following these steps.
+
+### Prerequisites
+
+- Python 3.x installed on your computer.
+- A modern web browser (Google Chrome, Microsoft Edge, Firefox, etc.).
+
+### 1. Clone the Repository
+
+Open your terminal or command prompt and run:
+
+```bash
+git clone https://github.com/YOUR-USERNAME/2027-personal-planner.git
+```
+
+Alternatively, download the repository as a ZIP file using the **Code → Download ZIP** option on GitHub.
+
+### 2. Navigate to the Project Folder
+
+Extract the ZIP file if necessary, then open the project folder.
+
+### 3. Build the Application
+
+Open a terminal inside the project directory and run:
+
+```bash
+py build.py
+```
+
+This generates the application using the source files in the `src/` directory.
+
+### 4. Start the Local Development Server
+
+Run:
+
+```bash
+py -m http.server 8000
+```
+
+### 5. Open the Application
+
+Open your web browser and visit:
+
+**http://localhost:8000**
+
+The planner should now be accessible locally on your computer.
+
+### 6. Stop the Server
+
+When you're finished, return to the terminal and press:
+
+```text
+Ctrl + C
+```
+
+### 💾 Data Storage
+
+The application uses browser `localStorage` to save planner entries locally.
+
+- Data remains available in the same browser on the same device.
+- Data is not automatically synchronised across different devices.
+- Clearing browser site data may remove saved entries.
+
+For demonstration purposes, the repository uses sample data rather than personal planner information.
+
+---
+
+*Thank you for checking out my project! Feedback and suggestions are welcome.*
+
 ## 📌 Project Status
 
 **Currently in development — Stage 1.**
